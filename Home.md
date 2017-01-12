@@ -1,18 +1,19 @@
-# Welcome to the Team #21 Gas Shutoff Sensor
+# Welcome to the Gas Shutoff Sensor Wiki
 
 
 ###Introduction:
 
-BluDAQ is a Bluetooth-enabled environmental monitor and automation system perfect for home or business applications.
+This is a wireless Gas Shutoff Sensor for residential use. 
+
 
 ###Project Team:
 This project is maintained by:
 
-<span title="ssalin@pdx.edu">[Sam Salin](mailto:ssalin@pdx.edu)</span>  
-<span title="arsalan2@pdx.edu">[Arsalan Sarvestani](mailto:arsalan2@pdx.edu)</span>  
-<span title="li4@pdx.edu">[Jelon Anderson](mailto:li4@pdx.edu)</span>  
-<span title="andy@pdx.edu">[Andy Elliott](mailto:andy@pdx.edu)</span>  
+<span title="wieseal@pdx.edu">[Alec Wiese](mailto:wieseal@pdx.edu)</span>  
+<span title="arsalan2@pdx.edu">[Arsalan Sabet Sarvestani](mailto:arsalan2@pdx.edu)</span>  
+<span title="kpinenut@yahoo.com">[Kam Robertson](mailto:kpinenut@yahoo.com)</span>  
+<span title="noahharvey4@hotmail.com">[Noah Harvey](mailto:noahharvey4@hotmail.com)</span>  
 
-(Practicum Team #5)
+(Capstone Team #21)
 
 _Please contact us for additional information._
