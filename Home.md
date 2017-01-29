@@ -2,7 +2,8 @@
 ##Portland State University Electrical Engineering 412/413 Capstone Project Winter/Spring 2017
 
 
-The Team: Noah Harvey, Arsalan Sabet, Alec Wiese, and Kam Robertson
+The Team:
+
 <span title="wieseal@pdx.edu">[Alec Wiese](mailto:wieseal@pdx.edu)</span>  
 <span title="arsalan2@pdx.edu">[Arsalan Sabet Sarvestani](mailto:arsalan2@pdx.edu)</span>  
 <span title="kpinenut@yahoo.com">[Kam Robertson](mailto:kpinenut@yahoo.com)</span>  
